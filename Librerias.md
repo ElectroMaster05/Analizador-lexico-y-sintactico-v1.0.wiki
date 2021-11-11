@@ -6,3 +6,6 @@
 ## Java CUP
 ### Cup es un generador de analizadores sintácticos LALR  en Java el cual recibe de entrada un archivo con la estructura de la gramática y su salida es un parser escrito en Java listo para usarse.
 ![](https://github.com/ElectroMaster05/Analizador-lexico-y-sintactico-v1.0/blob/main/wiki_images/cup.png)
+
+## RSyntaxTextArea 
+### RSyntaxTextArea proporciona resaltado de sintaxis, plegado de código y muchas otras características listas para usar
